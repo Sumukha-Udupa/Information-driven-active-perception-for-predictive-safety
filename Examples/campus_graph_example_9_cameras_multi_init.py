@@ -354,7 +354,7 @@ def campus_example_predictive_safety(iter_num=1000, batch_size=100, V=100, T=3, 
     no_sense_act = 0  # Action 0 is the NO sensing action
 
     # 5. Sensor Noise (Phase 1: Zero noise sanity check)
-    sensor_noise = 0.1
+    sensor_noise = 0.15  # 15% noise for all sensors.
 
     # 6. Sensor Costs (The Asymmetric Trap)
     sensor_cost = {
